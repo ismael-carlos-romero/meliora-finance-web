@@ -1,0 +1,19 @@
+{
+  "name": "Meliora Finance",
+  "short_name": "Meliora",
+  "description": "Tus finanzas como un juego: clasificá, ahorrá, comprá activos y salí de la Rueda.",
+  "lang": "es-AR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#14322e",
+  "theme_color": "#14322e",
+  "categories": ["finance", "education", "games"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icono.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
